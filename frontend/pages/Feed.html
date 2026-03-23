@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>CodeSphere App</title>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Finger+Paint&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kalam:wght@300;400;700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+    </head>
+    <style>
+        body {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            align-items: center;
+            justify-content: first baseline;
+            margin: 0;
+            overflow: hidden;
+            background: rgba(0, 0, 0, 0.884);
+        }
+
+        .section {
+            height: 100%;
+        }
+
+        #sidebar {
+            background: #ffffff2c;
+            box-shadow: 10px 0 15px rgba(0, 0, 0, 0.753);
+            width: 15%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: first baseline;
+            animation: slideIn 1s ease;
+            overflow: hidden;
+            margin-right: 1%;
+        }
+
+        .logo {
+            text-shadow: 5px 5px 5px black;
+            width: 90%;
+            height: 10%;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 200%;
+            font-family: Google Sans Flex;
+            color: white;
+            font-weight: 400;
+            margin-bottom: 15%;
+            border-bottom: 1px solid white;
+        }
+
+        #sidebar > nav {
+            height: 40%;
+            width: 80%;
+            display: flex;
+            flex-direction: column;
+            align-items: left;
+            justify-content: space-evenly;
+            gap: 5%;
+        }
+
+        nav > a {
+            text-decoration: none;
+            color: white;
+            font-size: 100%;
+            font-family: DM Sans;
+            width: 65%;
+            padding: 5%;
+            border-radius: 5px;
+            border: 1px solid white;
+            height: 10%;
+            transition: all 0.3s ease;
+        }
+
+        nav > a:hover {
+            border-radius: 50px;
+            width: 90%;
+            color: black;
+            box-shadow: inset 0 0 100px white;
+        }
+
+        nav > a:focus {
+            border-radius: 50px;
+            width: 115%;
+            color: black;
+            background: white;
+        }
+
+        #btnOne {
+            border-radius: 50px;
+            width: 115%;
+            color: black;
+            background: white;
+        }
+
+        #btnOne, #btnSix {
+            animation: slideIn 0.8s ease;
+        }
+
+        #btnTwo, #btnFive {
+            animation: slideIn 0.6s ease;
+        }
+
+        #btnThree, #btnFour {
+            animation: slideIn 0.4s ease;
+        }
+
+        #main {
+            width: 90%;
+            display: flex;
+            flex-direction: column;
+            align-items: left;
+            justify-content: first baseline;
+        }
+
+        .topbar {
+            height: 8%;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .feed {
+            background: blue;
+            height: 92%;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(-50vh);
+            }
+            to {
+                transform: translateX(0vh);
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateX(-50vh);
+            }
+        }
+
+    </style>
+    <body>
+        <!-- SIDEBAR -->
+        <aside class="section" id="sidebar">
+            <h2 class="logo">CodeSphere.</h2>
+            <nav>
+                <a href="#" id="btnOne">🏠 Feed</a>
+                <a href="#" id="btnTwo">👤 Profile</a>
+                <a href="#" id="btnThree">💻 Contests</a>
+                <a href="#" id="btnFour">💬 Community</a>
+                <a href="#" id="btnFive">💼 Jobs</a>
+                <a href="#" id="btnSix">🔔 Notifications</a>
+            </nav>
+        </aside>
+        <!-- MAIN -->
+        <div class="section" id="main">
+            <!-- TOPBAR -->
+            <header class="topbar">
+                <input type="text" placeholder="Search developers, posts..." />
+                <button id="logoutBtn">Logout</button>
+            </header>
+            <!-- FEED -->
+            <section class="feed">
+                <!-- CREATE POST -->
+                <div class="create-post">
+                    <textarea placeholder="Share something with developers..."></textarea>
+                    <button>Post</button>
+                </div>
+                <!-- SAMPLE POST -->
+                <div class="post">
+                    <div class="post-header">
+                        <div class="avatar">
+                        </div>
+                        <div>
+                            <h4>@aryan_dev</h4>
+                            <span>2 hours ago</span>
+                        </div>
+                    </div>
+                    <p class="post-content"> Just solved a dynamic programming problem 🚀 </p>
+                    <pre><code>console.log("Hello CodeSphere");</code></pre>
+                    <div class="post-actions">
+                        <button>❤️ Like</button>
+                        <button>💬 Comment</button>
+                    </div>
+                </div>
+                <div class="post">
+                    <div class="post-header">
+                        <div class="avatar">
+                        </div>
+                        <div>
+                            <h4>@ananya_codes</h4>
+                            <span>5 hours ago</span>
+                        </div>
+                    </div>
+                    <p class="post-content"> Working on a new MERN stack project 🔥 </p>
+                    <div class="post-actions">
+                        <button>❤️ Like</button>
+                        <button>💬 Comment</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </body>
+</html>

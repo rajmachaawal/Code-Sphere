@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CodeSphere ● Login</title>
+        <link type="image/png" sizes="16x16" rel="icon" href=".../icons8-sphere-ios7-16.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Finger+Paint&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kalam:wght@300;400;700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+    </head>
+    <style>
+        body {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.884);
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .pageHeader {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transform: scale(2);
+            margin-bottom: 3%;
+        }
+
+        .pageHeader > h1 {
+            font-family: Google Sans Flex;
+            font-weight: 400;
+        }
+
+        .sphereIcon {
+            filter: invert();
+        }
+
+        form {
+            height: 60%;
+            width: 20%;
+            background: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+            gap: 1%;
+            padding: 3%;
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.171);
+            border-left: outset grey 1px;
+            border-top: outset grey 1px;
+            box-shadow: 20px 10px 10px rgba(0, 0, 0, 0.753);
+            transition: all 0.3s ease;
+        }
+
+        form:hover {
+            transform: scale(1.1);
+        }
+
+        .formContainer {
+            display: flex;
+            flex-direction: column;
+            align-items: left;
+            justify-content: center;
+            height: 70%;
+            width: 90%;
+        }
+
+        label {
+            color: white;
+            font-size: 110%;
+            font-family: DM Sans;
+            margin-bottom: 2%;
+            width: 100%;
+        }
+
+        input {
+            height: 10%;
+            border-radius: 8px;
+            border: none;
+            font-family: Google Sans Flex;
+            padding-left: 4%;
+            transition: all 0.3s ease;
+        }
+
+        select {
+            padding-left: 4%;
+            height: 10%;
+            border-radius: 8px;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        input:focus {
+            transform: scale(1.1);
+        }
+
+        input:hover {
+            transform: scale(1.1);
+        }
+
+        select:focus {
+            transform: scale(1.1);
+        }
+
+        select:hover {
+            transform: scale(1.1);
+        }
+
+        #checkbox {
+            transform: scale(4);
+            border-radius: 0px;
+        }
+
+        .btn {
+            height: 10%;
+            width: 50%;
+            background: none;
+            border: 1px solid white;
+            color: white;
+            font-family: Google Sans Flex;
+            transition: all 0.3s ease;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 300;
+        }
+
+        .btn:hover {
+            font-weight: 500;
+            filter: drop-shadow(outset 0 0 0 10px white);
+            background: white;
+            border-radius: 25px;
+            color: black;
+        }
+
+        .division {
+            width: 90%;
+            height: 1px;
+            background: white;
+            margin-top: 2%;
+            margin-bottom: 2%;
+        }
+
+    </style>
+    <body>
+        <div class="pageHeader">
+            <h1>Code</h1>
+            <img width="40" height="40" src="https://img.icons8.com/ios/50/mesh.png" alt="mesh" class="sphereIcon"/>
+            <h1>.</h1>
+        </div>
+        <form action="SUBMIT">
+            <div class="formContainer">
+                <input type="text" name="username" placeholder="Username" required>
+                <br>
+                <input type="password" name="password" placeholder="Password" required>
+                <br>
+                <label for="DOB">Date of Birth</label>
+                <input type= "date" name="DOB" required>
+                <br>
+                <label for="gender">Gender</label>
+                <select name="gender" id="gender" required>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="transgender">Transgender</option>
+                    <option value="null">Prefer not to say</option>
+                </select>
+                <br>
+                <label for="policy"><input type="checkbox" value="yes" id="checkbox" required>I agree to T&Cs and Privacy Policy of CodeSphere.</label>
+                <br>
+            </div>
+            <button type="submit" class="btn" id="submitBtn">Sign Up</button>
+            <span class="division">
+            </span>
+            <button class="btn" id="googleLogin"><img width="20" height="20" src="https://img.icons8.com/color/48/google-logo.png" alt="google-logo"/>Login with Google</button>
+        </form>
+    </body>
+</html>

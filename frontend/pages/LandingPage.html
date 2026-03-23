@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Codesphere </title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Finger+Paint&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kalam:wght@300;400;700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+    </head>
+    <style>
+        body {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.884);
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .navbar {
+            width: 50%;
+            height: 7%;
+            background: rgba(255, 255, 255, 0.171);
+            border-radius: 50px;
+            backdrop-filter: blur(25px);
+            border-left: outset grey 1px;
+            border-top: outset grey 1px;
+            display: flex;
+            align-items: center;
+            margin: 0;
+            padding-left: 3%;
+            margin-top: 5%;
+            box-shadow: 20px 10px 10px rgba(0, 0, 0, 0.753);
+            transition: all 0.4s ease;
+            animation: cascadeIn 0.3s ease;
+        }
+
+        .navbar:hover {
+            width: 56%;
+            height: 8%;
+            font-size: 100%;
+            padding-left: 3.3%;
+            box-shadow: 22px 11px 11px rgba(0, 0, 0, 0.753);
+        }
+
+        .navRight {
+            height: 100%;
+            width: 70%;
+            display: flex;
+            align-items: center;
+            justify-content: first baseline;
+        }
+
+        .navTitle {
+            margin: 0;
+            font-family: Inter;
+            color: rgba(255, 255, 255, 0.897);
+            font-weight: 300;
+            font-size: 200%;
+        }
+
+        .navLeft {
+            height: 100%;
+            width: 30%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding-right: 5%;
+        }
+
+        .navLeft > button {
+            height: 60%;
+            width: 30%;
+            background: none;
+            border: 1px solid white;
+            color: white;
+            font-family: Google Sans Flex;
+            transition: all 0.3s ease;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 300;
+        }
+
+        .navLeft > button:hover {
+            font-weight: 500;
+            filter: drop-shadow(outset 0 0 0 10px white);
+            background: white;
+            border-radius: 25px;
+            color: black;
+        }
+
+        .scrollingBanner {
+            width: 250%;
+            height: max-content;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            transform: translateY(25vh);
+        }
+
+        .banners {
+            color: white;
+            font-family: Google Sans Flex;
+            font-weight: 300;
+            font-size: 800%;
+            text-shadow: 5px 5px 5px black;
+            margin: 0;
+            z-index: 1;
+            word-spacing: 5vh;
+        }
+
+        #bannerOne {
+            animation: scroll 20s linear infinite;
+        }
+
+        #bannerTwo {
+            animation: scroll 20s linear infinite;
+        }
+
+        .siteDescription {
+            z-index: 2;
+            background: rgba(255, 255, 255, 0.171);
+            backdrop-filter: blur(10px);
+            border-left: outset 1px grey;
+            border-radius: 25px;
+            height: 60%;
+            display: flex;
+            align-items: center;
+            justify-content: first baseline;
+            flex-direction: column;
+            width: 60%;
+            box-shadow: 20px 10px 10px rgba(0, 0, 0, 0.753);
+            transform: translateY(-10vh);
+            margin: 0;
+            transition: all 0.3s ease;
+        }
+
+        .siteDescription:hover {
+            height: 65%;
+            width: 65%;
+        }
+
+        @keyframes scroll {
+            0% {
+                transform: translateX(-300vh);
+            }
+            50% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(300vh);
+            }
+        }
+
+        @keyframes cascadeIn {
+            0% {
+                transform: translateX(-50vh);
+                opacity: 0;
+            }
+            100% {
+                transform: translateX(0vh);
+                opacity: 1;
+            }
+        }
+
+    </style>
+    <body>
+        <div class="navbar">
+            <div class="navRight">
+                <h1 class="navTitle">CodeSphere.</h1>
+            </div>
+            <div class="navLeft">
+                <button class="navBtn">Login</button>
+                <button class="navBtn">Sign Up</button>
+            </div>
+        </div>
+        <div class="scrollingBanner">
+            <h1 id="bannerOne" class="banners">Connect. Compete. Grow</h1>
+            <h1 id="bannerTwo" class="banners">Connect. Compete. Grow</h1>
+        </div>
+        <div class="siteDescription">
+        </div>
+    </body>
+</html>
